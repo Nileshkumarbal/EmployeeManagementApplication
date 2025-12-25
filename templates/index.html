@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About our website</title>
+</head>
+<body>
+    <div class="container" style="text-align:center">
+          {% include "navbar.html" %}
+        <h1>This is our index page</h1>
+    <form method="POST">
+    {% csrf_token %}
+    <input type="text" name="name" placeholder="Name" required>
+    <input type="text" name="collage" placeholder="College" required>
+    <input type="number" name="age" required placeholder="Age">
+    <input type="checkbox" name="is_active"> Active
+    <button type="submit">Save</button>
+</form>
+
+            <p>A custom website is a unique online platform built from scratch, tailored precisely to a business's specific goals, brand, and audience, unlike template sites that use pre-made designs. It offers unique branding, personalized features (like calculators or booking systems), better performance, robust security, improved SEO, and full scalability, though it generally costs more initially than template-based solutions. </p>
+            <button>Contact us</button>
+    </div>
+    <h1>Date:</h1>
+    <p>{{ date }}</p>
+</body>
+</html>
